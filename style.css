@@ -244,3 +244,43 @@ footer p { margin: 0; }
     font-size: clamp(23px, 3vw, 32px); line-height: 1.2; font-weight: 700;
 }
 #about .intro-summary { max-width: 72ch; margin-bottom: 10px; font-size: 16px; color: #3b4b53; }
+
+.news-archive { color: var(--muted); font-size: 14px; }
+.news-archive summary { cursor: pointer; width: fit-content; color: var(--link); }
+.news-archive ul { margin: 10px 0 0; }
+.highlight-label { display: block; margin-bottom: 4px; color: #506b73; font-size: 11px; font-weight: 650; }
+.intro-talk { margin: 0; font-size: 14px; }
+.intro-talk span { padding: 0 .25rem; color: var(--muted); }
+
+/* Match the same text-first layout across the three featured examples. */
+.research-features { gap: 0; }
+.research-features .research-feature {
+    grid-template-columns: minmax(0, 3fr) minmax(0, 4fr);
+    gap: clamp(12px, 3vw, 28px); align-items: center;
+    padding: 21px 0; border-bottom: 1px solid var(--rule);
+}
+.research-features .research-feature:first-child { padding-top: 2px; }
+.research-features .highlight-figure { min-width: 0; margin: 0; }
+.research-features .highlight-figure img { width: 100%; height: auto; max-height: none; }
+.research-feature h3 { font-size: 18px; }
+.research-more { margin-top: 16px; }
+.research-more .highlight-grid { margin-top: 18px; }
+.research-more > summary, .hano-full > summary { width: fit-content; color: var(--link); cursor: pointer; font-size: 13px; }
+.hano-full { margin-top: 8px; }
+.hano-full img { margin-top: 6px; }
+.hano-visual figcaption { margin: 0 0 5px; color: #3b4b53; font-size: 13px; font-weight: 650; }
+.hano-legend { display: flex; flex-wrap: wrap; gap: 5px 12px; padding: 0; margin: 0 0 7px; list-style: none; font-size: 12px; }
+.hano-legend li { display: inline-flex; align-items: center; gap: 5px; }
+.hano-line { display: inline-block; width: 19px; border-top: 3px solid; }
+.hano-line.reference { border-color: #191919; }
+.hano-line.fno { border-color: #d61818; border-top-style: dashed; }
+.hano-line.hano { border-color: #2020e6; }
+@media (max-width: 680px) {
+    .profile-sidebar { margin-bottom: 25px; }
+    .intro-title { font-size: clamp(22px, 5.7vw, 27px); }
+    #about .intro-summary { font-size: 15px; }
+}
+@media (max-width: 640px) {
+    .research-features .research-feature { grid-template-columns: minmax(0, 1fr); }
+    .research-feature h3 { font-size: 17px; }
+}
