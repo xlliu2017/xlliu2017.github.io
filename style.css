@@ -1,4 +1,5 @@
 /* A restrained academic layout inspired by jiongchen.github.io. */
+/* Evidence-first: a short introduction and three visible research examples. */
 :root {
     color-scheme: light;
     --text: #333;
@@ -18,7 +19,7 @@ body {
 }
 a { color: var(--link); text-decoration: none; }
 a:hover { text-decoration: underline; }
-a:focus-visible, summary:focus-visible {
+a:focus-visible, summary:focus-visible, button:focus-visible {
     outline: 2px solid var(--link);
     outline-offset: 4px;
 }
@@ -283,4 +284,55 @@ footer p { margin: 0; }
 @media (max-width: 640px) {
     .research-features .research-feature { grid-template-columns: minmax(0, 1fr); }
     .research-feature h3 { font-size: 17px; }
+}
+
+/* Compact reading hierarchy; the research evidence stays visible. */
+.masthead-inner { padding-top: 19px; padding-bottom: 19px; }
+.page-shell { margin-top: 30px; }
+#about { margin-bottom: 27px; }
+.intro-title { font-size: clamp(25px, 2.6vw, 31px); letter-spacing: -.025em; }
+#about .intro-summary { max-width: 69ch; line-height: 1.6; margin-bottom: 0; }
+.research-features .highlight-label { font-size: 14px; font-weight: 500; }
+.research-features .highlight-card p { font-size: 16px; line-height: 1.5; }
+.research-features .highlight-card-body > a,
+.research-more > summary, .hano-full > summary,
+.mgno-cycle figcaption, .hano-visual figcaption, .hano-legend { font-size: 14px; }
+.research-features .research-feature {
+    padding: 25px 0;
+    grid-template-areas: "heading visual" "notes visual";
+    row-gap: 7px;
+}
+.research-heading { grid-area: heading; align-self: end; }
+.research-notes { grid-area: notes; align-self: start; }
+.research-features .highlight-figure { grid-area: visual; }
+.research-features .highlight-card p.highlight-venue { font-size: 13px; line-height: 1.5; }
+.news-list, .publication-list, #education ul, #activities ul, #contact p { font-size: 16px; }
+.publication-list .title { font-size: 16px; }
+.publication-list .authors, .publication-list .venue { font-size: 14px; }
+.hano-full > summary, .research-more > summary { padding: 3px 0; }
+.mgno-cycle button { min-height: 36px; }
+.research-features .research-feature:first-child { padding-top: 0; }
+.research-feature h3 { font-size: 20px; letter-spacing: -.015em; }
+.hano-visual { max-width: 420px; justify-self: end; }
+@media (max-width: 680px) {
+    .masthead-inner { padding: 13px 20px; }
+    .site-name { display: none; }
+    .site-nav { gap: 8px 17px; }
+    .site-nav a { font-size: 14px; }
+    .page-shell { margin-top: 22px; }
+    .profile-sidebar { grid-template-columns: 64px minmax(0, 1fr); gap: 15px; margin-bottom: 26px; }
+    .profile-pic { width: 64px; height: 64px; }
+    .profile-sidebar h1 { margin-bottom: 3px; font-size: 21px; }
+    .profile-role { font-size: 14px; }
+    .profile-affiliation { font-size: 14px; margin-bottom: 5px; }
+    .profile-bio { display: none; }
+    .profile-links { gap: 0 16px; }
+    #about .intro-summary { font-size: 16px; }
+    .intro-title { font-size: 26px; max-width: 20ch; }
+    .research-features .research-feature { row-gap: 12px; padding: 25px 0; }
+    .research-feature h3 { font-size: 19px; }
+    .hano-visual { width: 100%; justify-self: stretch; }
+}
+@media (max-width: 640px) {
+    .research-features .research-feature { grid-template-areas: "heading" "visual" "notes"; }
 }
