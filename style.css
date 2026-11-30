@@ -193,3 +193,43 @@ footer p { margin: 0; }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+/* The original MgNO diagram from the ISCMM talk. */
+.mgno-cycle { margin: 0; width: 100%; min-width: 0; }
+.mgno-cycle-svg { display: block; width: 100%; height: auto; aspect-ratio: 1184 / 395; font-family: Arial, sans-serif; }
+.mgno-cycle figcaption { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; margin-top: 8px; font-size: 13px; }
+.mgno-cycle button { font: inherit; color: var(--link); background: transparent; border: 1px solid #cbd9df; border-radius: 4px; padding: 4px 9px; cursor: pointer; }
+@keyframes mgno-emphasis {
+    0%, 100% { stroke-width: 2.7px; opacity: 1; }
+    24%, 76% { stroke-width: 6px; opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .mgno-cycle.play-cycle .cycle-down { animation: mgno-emphasis 1.25s .15s both; }
+    .mgno-cycle.play-cycle .cycle-up { animation: mgno-emphasis 1.4s 1.4s both; }
+    .mgno-cycle.play-cycle .cycle-skip { animation: mgno-emphasis 1.2s 1.55s both; }
+    .mgno-cycle.play-cycle .cycle-out { animation: mgno-emphasis 1.15s 2.88s both; }
+}
+
+.mgno-cycle .loop-circuit { display: block; width: 100%; height: auto; aspect-ratio: 1160 / 279; }
+.mgno-cycle .loop-circuit text { text-anchor: middle; fill: #352832; font: 600 23px Arial, sans-serif; }
+.mgno-cycle .loop-circuit .loop-small { font: 19px Arial, sans-serif; fill: #53464d; }
+.mgno-cycle .loop-circuit .loop-symbol { font: italic 27px Georgia, serif; fill: #214e48; }
+.mgno-cycle .loop-circuit .loop-next-state { font: italic 24px Georgia, serif; fill: #55454d; }
+.mgno-cycle .loop-circuit .loop-feed text { font-size: 21px; fill: #235d54; }
+.mgno-cycle .loop-circuit .loop-core-title { fill: #205b51; }
+.mgno-cycle .loop-core > rect { fill: #edf5f2; stroke: #397566; stroke-width: 2; }
+.mgno-cycle .loop-init rect, .mgno-cycle .loop-read rect { fill: #f8f5f6; stroke: #a99aa0; stroke-width: 1.7; }
+.mgno-cycle .loop-circuit .loop-back-label { font-size: 19px; fill: #69505b; }
+.mgno-cycle .loop-travel { opacity: 0; pointer-events: none; }
+@keyframes talk-loop-travel {
+    0% { opacity: 0; stroke-dashoffset: 12; }
+    10%, 85% { opacity: 1; }
+    100% { opacity: 0; stroke-dashoffset: -100; }
+}
+@media (prefers-reduced-motion: no-preference) {
+    .mgno-cycle.play-cycle .loop-travel { stroke-dasharray: 12 120; }
+    .mgno-cycle.play-cycle .loop-first { animation: talk-loop-travel .55s .10s both; }
+    .mgno-cycle.play-cycle .loop-result-two { animation: talk-loop-travel .7s .62s 4 both; }
+    .mgno-cycle.play-cycle .loop-return-two { animation: talk-loop-travel .7s .76s 4 both; }
+    .mgno-cycle.play-cycle .loop-result-three { animation: talk-loop-travel .8s 3.52s both; }
+}
