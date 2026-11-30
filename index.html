@@ -10,7 +10,7 @@
     <meta property="og:description" content="Neural operators, multiscale PDE solvers, and the mathematics of approximation.">
     <meta property="og:url" content="https://xlliu2017.github.io/">
     <meta property="og:image" content="https://xlliu2017.github.io/images/profile/xinliang-liu-540.jpg">
-    <link rel="stylesheet" href="style.css?v=research-home">
+    <link rel="stylesheet" href="style.css?v=hano-detail">
     <link rel="stylesheet" href="talks/iscmm-2026-zh/vendor/katex/katex.min.css">
     <script src="mgno-cycle.js" defer></script>
 </head>
@@ -87,6 +87,27 @@
     <!-- Research Highlights -->
     <section id="highlights" class="container">
         <h2 class="section-title">Research Highlights</h2>
+        <article class="hano-feature" id="hano">
+            <span class="highlight-label">Multiscale learning</span>
+            <h3><a href="https://doi.org/10.1016/j.jcp.2024.112944">HANO: Recovering fine-scale gradients</a></h3>
+            <p>For this multiscale elliptic problem, HANO captures the sharp dip in <span class="hano-notation">∂u/∂y</span> near <span class="hano-notation"><i>y</i> ≈ 0.255</span> that the FNO prediction smooths out. Both models are compared with the same reference solution along <span class="hano-notation"><i>x</i> = 0</span>.</p>
+            <ul class="hano-legend" aria-label="Line styles used in both plots">
+                <li><span class="hano-line reference" aria-hidden="true"></span>Reference</li>
+                <li><span class="hano-line fno" aria-hidden="true"></span>FNO</li>
+                <li><span class="hano-line hano" aria-hidden="true"></span>HANO</li>
+            </ul>
+            <div class="hano-comparison">
+                <figure>
+                    <figcaption>Full cross-section</figcaption>
+                    <a href="talks/iscmm-2026-zh/figures/hano/fig1b.png"><img src="talks/iscmm-2026-zh/figures/hano/fig1b.png" width="1100" height="1100" loading="lazy" decoding="async" alt="Reference, FNO and HANO curves for the solution derivative along x equals zero"></a>
+                </figure>
+                <figure>
+                    <figcaption>Same cross-section, enlarged</figcaption>
+                    <a href="talks/iscmm-2026-zh/figures/hano/fig1b-zoom.png"><img src="talks/iscmm-2026-zh/figures/hano/fig1b-zoom.png" width="560" height="375" loading="lazy" decoding="async" alt="Close-up from y equals 0.20 to 0.34; the blue HANO curve follows a sharp dip in the black reference curve that the red dashed FNO curve misses"></a>
+                </figure>
+            </div>
+            <p class="hano-source"><a href="https://arxiv.org/html/2210.10890v3#S1.F1">Paper, Fig. 1(b)</a><a href="https://github.com/xlliu2017/HANO">Code</a><a href="talks/iscmm-2026-zh/?v=phase-free#slide=4">Talk slide</a></p>
+        </article>
         <h3 class="highlight-subheading">Recent projects</h3>
         <div class="highlight-grid">
             <article class="highlight-card">
@@ -162,17 +183,6 @@
         </div>
         <h3 class="highlight-subheading">Selected papers</h3>
         <div class="highlight-grid">
-            <article class="highlight-card">
-                <a class="highlight-figure" href="hano-idea.svg" aria-label="View the HANO idea"><img src="hano-idea.svg" alt="Hierarchical attention connects features at fine, intermediate, and coarse scales; an H1 loss learns both values and gradients." loading="lazy" width="480" height="280"></a>
-                <div class="highlight-card-body">
-                    <span class="highlight-label">Multiscale learning</span>
-                    <h3><a href="https://doi.org/10.1016/j.jcp.2024.112944">HANO: Mitigating spectral bias</a></h3>
-                    <p>Hierarchical attention connects local detail with long-range interactions. An empirical H<sup>1</sup> loss helps learn high-frequency components of multiscale PDE solutions.</p>
-                    <p class="highlight-venue">Journal of Computational Physics, 2024</p>
-                    <a href="https://arxiv.org/abs/2210.10890" target="_blank">Paper</a>
-                    <a href="https://github.com/xlliu2017/HANO" target="_blank" rel="noopener noreferrer">Code</a>
-                </div>
-            </article>
             <article class="highlight-card highlight-wide">
                 <a class="highlight-figure" href="research-highlight-acmp.png" aria-label="View Figure 1 from the ACMP paper"><img src="research-highlight-acmp.png" alt="Original ACMP Figure 1: one-step message passing combines attraction, repulsion and the double-well potential to update node features." loading="lazy" width="739" height="160"></a>
                 <div class="highlight-card-body">
