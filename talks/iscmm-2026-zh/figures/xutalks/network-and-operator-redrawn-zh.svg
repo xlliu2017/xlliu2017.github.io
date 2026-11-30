@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="300" viewBox="0 0 1152 300" role="img" aria-labelledby="no6-title no6-desc">
+  <title id="no6-title">同一神经网络在标量空间和函数空间中的对比</title>
+  <desc id="no6-desc">每幅图都有两个输入、四个隐藏神经元和一个输出。高亮边从第一个输入通向第一个隐藏神经元；左边的权重是数，右边的是线性算子。右侧每条曲线代表一个完整函数，而不是单个网格点。</desc>
+  <style>
+    .no6-title{font:700 25px Arial,sans-serif;fill:#852548}
+    .no6-sub{font:19px Arial,sans-serif;fill:#493f46}
+    .no6-stage{font:600 16px Arial,sans-serif;fill:#655963;text-anchor:middle}
+    .no6-wire{fill:none;stroke:#88828b;stroke-width:1.9;marker-end:url(#no6-arrow)}
+    .no6-focus-wire{stroke:#1b7065;stroke-width:3.5;marker-end:url(#no6-arrow-focus)}
+    .no6-input{fill:#f8f5f6;stroke:#a69aa1;stroke-width:1.5}
+    .no6-hidden{fill:#eef5f2;stroke:#73988e;stroke-width:1.5}
+    .no6-selected{fill:#19695e;stroke:#14584f;stroke-width:2}
+    .no6-output{fill:#faeff3;stroke:#a64366;stroke-width:1.7}
+    .no6-value{font:italic 24px Georgia,serif;text-anchor:middle;fill:#312832}
+    .no6-field .no6-value{font-size:21px}
+    .no6-value.no6-light{fill:white}
+    .no6-label{font:600 16px Arial,sans-serif;text-anchor:middle;fill:#175f56}
+    .no6-weight{font:italic 23px Georgia,serif}
+    .no6-profile{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.2}
+  </style>
+  <defs>
+    <marker id="no6-arrow" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0 8 4 0 8z" fill="#88828b"/></marker>
+    <marker id="no6-arrow-focus" viewBox="0 0 8 8" refX="7.6" refY="4" markerWidth="3.3" markerHeight="3.3" orient="auto"><path d="M0 0 8 4 0 8z" fill="#1b7065"/></marker>
+    <!-- The original plate has six input-to-hidden edges and four readout edges. -->
+    <g id="no6-graph">
+      <g class="no6-stage"><text x="65" y="78">输入</text><text x="276" y="78">隐藏神经元</text><text x="495" y="78">输出</text></g>
+      <g class="no6-wire">
+        <path data-edge="i1-h2" d="M116 154 C160 154 175 157 222 158"/>
+        <path data-edge="i1-h3" d="M116 165 C153 165 183 203 222 209"/>
+        <path d="M116 225 C160 225 183 172 222 170" stroke="white" stroke-width="6.5" marker-end="none"/>
+        <path data-edge="i2-h2" d="M116 225 C160 225 183 172 222 170"/>
+        <path data-edge="i2-h3" d="M116 237 C158 237 182 224 222 221"/>
+        <path data-edge="i2-h4" d="M116 249 C164 249 182 268 222 268"/>
+        <path data-edge="h1-o" d="M328 109 C380 109 396 178 442 178"/>
+        <path data-edge="h2-o" d="M328 162 C379 162 397 189 442 189"/>
+        <path data-edge="h3-o" d="M328 215 C379 215 397 201 442 201"/>
+        <path data-edge="h4-o" d="M328 268 C380 268 396 212 442 212"/>
+        <path class="no6-focus-wire" data-edge="i1-h1" d="M116 143 C159 143 180 109 222 109"/>
+      </g>
+      <g>
+        <rect data-node="i1" class="no6-input" x="14" y="133" width="102" height="42" rx="6"/>
+        <rect data-node="i2" class="no6-input" x="14" y="216" width="102" height="42" rx="6"/>
+        <rect data-node="h1" class="no6-hidden no6-selected" x="224" y="88" width="104" height="42" rx="6"/>
+        <rect data-node="h2" class="no6-hidden" x="224" y="141" width="104" height="42" rx="6"/>
+        <rect data-node="h3" class="no6-hidden" x="224" y="194" width="104" height="42" rx="6"/>
+        <rect data-node="h4" class="no6-hidden" x="224" y="247" width="104" height="42" rx="6"/>
+        <rect data-node="o" class="no6-output" x="444" y="171" width="102" height="48" rx="6"/>
+      </g>
+    </g>
+  </defs>
+
+  <g class="no6-scalar" transform="translate(0 0)">
+    <text class="no6-title" x="0" y="26">神经网络</text>
+    <text class="no6-sub" x="0" y="51">四个隐藏神经元：一个向量中的四个数。</text>
+    <use href="#no6-graph"/>
+    <text class="no6-label" x="144" y="101"><tspan class="no6-weight">w₁₁</tspan> · 标量</text>
+    <g class="no6-value">
+      <text x="65" y="161">x₁</text><text x="65" y="244">x₂</text>
+      <text x="276" y="116" class="no6-value no6-light">h₁</text><text x="276" y="169">h₂</text>
+      <text x="276" y="222">h₃</text><text x="276" y="275">h₄</text><text x="495" y="202">y</text>
+    </g>
+  </g>
+  <path d="M574 0v292" stroke="#e2d5da" stroke-width="1"/>
+  <g class="no6-field" transform="translate(596 0)">
+    <text class="no6-title" x="0" y="26">神经算子</text>
+    <text class="no6-sub" x="0" y="51">四个隐藏神经元：四个函数，而非一个函数的四个采样值。</text>
+    <use href="#no6-graph"/>
+    <text class="no6-label" x="144" y="101"><tspan class="no6-weight">𝒲₁₁</tspan> · 算子</text>
+    <g class="no6-value">
+      <text x="41" y="161">u₁(·)</text><text x="41" y="244">u₂(·)</text>
+      <text x="251" y="116" class="no6-value no6-light">h₁(·)</text><text x="251" y="169">h₂(·)</text>
+      <text x="251" y="222">h₃(·)</text><text x="251" y="275">h₄(·)</text><text x="472" y="202">y(·)</text>
+    </g>
+    <!-- A profile is a glyph for an entire function, not an additional network node. -->
+    <g class="no6-profile" color="#655b63">
+      <path d="M70 159 C77 159 78 147 85 147 S93 161 105 151"/>
+      <path d="M70 231 C76 228 79 244 87 244 S97 228 105 232"/>
+    </g>
+    <g class="no6-profile" color="#27675c">
+      <path data-profile="h1" d="M281 115 C287 115 290 99 297 101 S308 115 317 106" stroke="white"/>
+      <path data-profile="h2" d="M281 156 C291 156 289 170 299 169 S308 154 317 158"/>
+      <path data-profile="h3" d="M281 220 C289 220 288 205 295 209 S305 226 317 211"/>
+      <path data-profile="h4" d="M281 264 C288 258 290 276 298 275 S306 259 317 265"/>
+    </g>
+    <path class="no6-profile" color="#943e5e" d="M497 201 C506 201 504 184 513 185 S525 207 535 193"/>
+  </g>
+</svg>
