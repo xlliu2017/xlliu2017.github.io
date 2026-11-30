@@ -233,3 +233,34 @@ footer p { margin: 0; }
     .mgno-cycle.play-cycle .loop-return-two { animation: talk-loop-travel .7s .76s 4 both; }
     .mgno-cycle.play-cycle .loop-result-three { animation: talk-loop-travel .8s 3.52s both; }
 }
+
+/* A short research introduction and a direct route to the latest talk. */
+:root { --link: #086d87; }
+#about .intro-kicker {
+    margin: 0 0 10px; color: var(--link); font-size: 13px; font-weight: 650;
+}
+.intro-title {
+    margin: 0 0 15px; max-width: 19ch; color: #1a3441;
+    font-size: clamp(30px, 4.1vw, 48px); line-height: 1.12; font-weight: 700;
+}
+#about .intro-summary { max-width: 68ch; margin-bottom: 17px; font-size: 16px; color: #3b4b53; }
+.intro-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 24px; font-size: 14px; font-weight: 650; }
+.featured-talk {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px 20px;
+    padding: 13px 16px; border-left: 3px solid #087b87; background: #f2f8f9;
+}
+#about .featured-eyebrow { margin: 0 0 3px; color: #42717a; font-size: 12px; font-weight: 650; }
+#about .featured-title { margin: 0; color: #243c47; font-size: 15px; font-weight: 650; }
+.featured-link { flex-shrink: 0; font-size: 14px; font-weight: 650; }
+.news-archive { color: var(--muted); font-size: 14px; }
+.news-archive summary { cursor: pointer; width: fit-content; color: var(--link); }
+.news-archive ul { margin: 10px 0 0; }
+@media (max-width: 680px) {
+    .profile-sidebar { margin-bottom: 25px; }
+    .intro-title { font-size: clamp(29px, 7vw, 37px); }
+    #about .intro-summary { font-size: 15px; }
+}
+.highlight-label {
+    display: block; margin-bottom: 4px; color: #506b73;
+    font-size: 11px; font-weight: 650; letter-spacing: .015em;
+}

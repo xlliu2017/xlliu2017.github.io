@@ -3,9 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Xinliang Liu, Assistant Professor at Shenzhen Loop Area Institute. Research in scientific machine learning, neural operators, and multiscale numerical methods.">
+    <meta name="description" content="Xinliang Liu, Assistant Professor at Shenzhen Loop Area Institute. Research on neural operators, multiscale PDE solvers, and the mathematics of approximation.">
     <title>Xinliang Liu — Academic Homepage</title>
-    <link rel="stylesheet" href="style.css?v=talk-operators">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Xinliang Liu | Scientific machine learning">
+    <meta property="og:description" content="Neural operators, multiscale PDE solvers, and the mathematics of approximation.">
+    <meta property="og:url" content="https://xlliu2017.github.io/">
+    <meta property="og:image" content="https://xlliu2017.github.io/images/profile/xinliang-liu-540.jpg">
+    <link rel="stylesheet" href="style.css?v=research-home">
     <link rel="stylesheet" href="talks/iscmm-2026-zh/vendor/katex/katex.min.css">
     <script src="mgno-cycle.js" defer></script>
 </head>
@@ -22,13 +27,14 @@
                 <a href="#talks">Talks</a>
                 <a href="#education">Background</a>
                 <a href="#activities">Service</a>
+                <a href="#contact">Contact</a>
             </nav>
         </div>
     </header>
 
     <div class="page-shell">
         <aside class="profile-sidebar" aria-label="Academic profile">
-            <img src="Xinliang-Liu-min.JPG" alt="Xinliang Liu" class="profile-pic" width="170" height="170">
+            <img src="images/profile/xinliang-liu-540.jpg" alt="Xinliang Liu" class="profile-pic" decoding="async" width="170" height="170">
             <div class="profile-details">
                 <h1>Xinliang Liu</h1>
                 <p class="profile-role">Assistant Professor</p>
@@ -45,9 +51,17 @@
     <main>
     <!-- About Me Section -->
     <section id="about" class="container">
-        <h2 class="section-title">About</h2>
-        <p>I am an Assistant Professor at Shenzhen Loop Area Institute (SLAI). My research develops mathematical and computational tools for scientific machine learning, with an emphasis on neural operators, neural-network theory, and efficient solvers for multiscale partial differential equations.</p>
-        <p>Previously, I was a Postdoctoral Fellow in Computer, Electrical and Mathematical Science and Engineering at <a href="https://www.kaust.edu.sa/en" target="_blank">King Abdullah University of Science and Technology (KAUST)</a> (2022–2025), working with <a href="http://www.multigrid.org/xu/" target="_blank">Prof. Jinchao Xu</a>. I received my Ph.D. in Applied Mathematics from <a href="https://en.sjtu.edu.cn/" target="_blank">Shanghai Jiao Tong University</a> in 2021 under the supervision of <a href="https://ins.sjtu.edu.cn/people/lzhang/home.html" target="_blank">Prof. Lei Zhang</a>, and was a visiting scholar at <a href="https://www.caltech.edu/" target="_blank">Caltech</a> with <a href="https://users.cms.caltech.edu/~owhadi/" target="_blank">Prof. Houman Owhadi</a> in 2019–2020.</p>
+        <p class="intro-kicker">Scientific machine learning and numerical analysis</p>
+        <h2 class="intro-title">Learning operators for multiscale PDEs</h2>
+        <p class="intro-summary">I study how neural operators can resolve fine-scale structure, accelerate PDE solvers, and recover hidden material properties from measurements. My work combines multigrid methods with approximation theory.</p>
+        <div class="intro-links"><a href="#highlights">Research highlights</a><a href="#publications">Publications</a></div>
+        <div class="featured-talk">
+            <div>
+                <p class="featured-eyebrow">Invited talk · ISCMM 2026</p>
+                <p class="featured-title" lang="zh-CN">计算力学中的多重网格：场预测、方程求解与反演成像</p>
+            </div>
+            <a class="featured-link" href="talks/iscmm-2026-zh/?v=phase-free" hreflang="zh-CN">Slides <span aria-hidden="true">↗</span></a>
+        </div>
     </section>
 
     <!-- News Section -->
@@ -59,23 +73,15 @@
             <li class="list-item"><strong>2026:</strong> Our paper, <a href="https://arxiv.org/abs/2603.18527" target="_blank">Born-Preconditioned Learning for Iterative Neural PDE Solvers</a>, has been accepted at NeurIPS 2026. Congratulations to Juntao Wang, who carried out this project under my supervision!</li>
             <li class="list-item"><strong>2027:</strong> I will serve as an Area Chair for ICML 2027 and ICLR 2027.</li>
             <li class="list-item"><strong>2026:</strong> I am serving as an Area Chair for ICLR 2026 and NeurIPS 2026.</li>
+        </ul>
+        <details class="news-archive">
+            <summary>Earlier news</summary>
+            <ul class="news-list">
             <li class="list-item"><strong>September 2025:</strong> I joined Ocean University of China as an Associate Professor.</li>
             <li class="list-item"><strong>April–May 2025:</strong> I gave an invited talk at the Oberwolfach Workshop on Computational Multiscale Methods. <a href="https://mfo.de/" target="_blank">[MFO]</a></li>
             <li class="list-item"><strong>June 2024:</strong> Honored to receive First Prize in the "AI for Science" competition hosted by the DeepModeling community on the Bohrium platform. Our model, MgNO, was a collaborative effort with <a href="https://juncaihe.github.io/" target="_blank">Juncai He</a> and Bo Xu (SJTU). <a href="https://bohrium.dp.tech/competitions/2512153120?tab=introduce" target="_blank">[Competition Details]</a></li>
-        </ul>
-    </section>
-
-    <!-- Research Interests -->
-    <section id="research" class="container">
-        <h2 class="section-title">Research Interests</h2>
-        <p>I develop AI-driven numerical methods for scientific computing, especially for multiscale problems and partial differential equations. My work connects approximation theory and numerical analysis with modern machine learning.</p>
-        <ul class="research-list">
-            <li class="list-item">Neural-network theory, kernels, and approximation</li>
-            <li class="list-item">Operator learning and AI for PDEs</li>
-            <li class="list-item">Multiscale, multigrid, and numerical homogenization methods</li>
-            <li class="list-item">Graph learning and scientific machine learning</li>
-        </ul>
-        <p>My work has appeared or been accepted in <i>Mathematics of Computation</i>, <i>Inverse Problems</i>, <i>Journal of Computational Physics</i>, <i>SIAM Multiscale Modeling &amp; Simulation</i>, <i>Applied and Computational Harmonic Analysis</i>, NeurIPS, ICLR, and LoG.</p>
+            </ul>
+        </details>
     </section>
 
     <!-- Research Highlights -->
@@ -124,7 +130,7 @@
                     <figcaption><button type="button" data-talk-replay hidden>Replay animation</button><a href="talks/iscmm-2026-zh/?v=phase-free#slide=10">View original slide</a></figcaption>
                 </figure>
                 <div class="highlight-card-body">
-                    <span class="highlight-label">Operator learning · Multiscale PDEs</span>
+                    <span class="highlight-label">Neural operators · Multiscale PDEs</span>
                     <h3><a href="https://doi.org/10.1016/j.jcp.2026.115189">Self-composing neural operators</a></h3>
                     <p>Build a deeper PDE surrogate by reusing one backbone with shared weights. Train-and-Unroll grows the composition depth during training, without adding new backbone parameters.</p>
                     <a href="https://doi.org/10.1016/j.jcp.2026.115189" target="_blank">Paper</a>
@@ -159,6 +165,7 @@
             <article class="highlight-card">
                 <a class="highlight-figure" href="hano-idea.svg" aria-label="View the HANO idea"><img src="hano-idea.svg" alt="Hierarchical attention connects features at fine, intermediate, and coarse scales; an H1 loss learns both values and gradients." loading="lazy" width="480" height="280"></a>
                 <div class="highlight-card-body">
+                    <span class="highlight-label">Multiscale learning</span>
                     <h3><a href="https://doi.org/10.1016/j.jcp.2024.112944">HANO: Mitigating spectral bias</a></h3>
                     <p>Hierarchical attention connects local detail with long-range interactions. An empirical H<sup>1</sup> loss helps learn high-frequency components of multiscale PDE solutions.</p>
                     <p class="highlight-venue">Journal of Computational Physics, 2024</p>
@@ -169,6 +176,7 @@
             <article class="highlight-card highlight-wide">
                 <a class="highlight-figure" href="research-highlight-acmp.png" aria-label="View Figure 1 from the ACMP paper"><img src="research-highlight-acmp.png" alt="Original ACMP Figure 1: one-step message passing combines attraction, repulsion and the double-well potential to update node features." loading="lazy" width="739" height="160"></a>
                 <div class="highlight-card-body">
+                    <span class="highlight-label">Graph learning</span>
                     <h3><a href="https://arxiv.org/abs/2206.05437">ACMP: Allen–Cahn message passing</a></h3>
                     <p>Model node features as interacting particles: attraction and repulsion maintain separation, while an Allen–Cahn reaction stabilizes the dynamics. This counters oversmoothing in deep graph networks.</p>
                     <p class="highlight-venue">ICLR 2023 · Spotlight</p>
@@ -184,6 +192,7 @@
                     <figcaption><button type="button" data-talk-replay hidden>Replay animation</button><a href="talks/iscmm-2026-zh/?v=phase-free#slide=8">View original slide</a></figcaption>
                 </figure>
                 <div class="highlight-card-body">
+                    <span class="highlight-label">Operator architectures</span>
                     <h3><a href="https://arxiv.org/abs/2310.19809">MgNO: Neural operators via multigrid</a></h3>
                     <p>Parameterize linear operators with a learnable multigrid V-cycle. Fine-grid smoothing and coarse-grid corrections connect local structure with long-range coupling.</p>
                     <p class="highlight-venue">ICLR 2024</p>
@@ -194,6 +203,7 @@
             <article class="highlight-card">
                 <a class="highlight-figure" href="sobolev-relu-idea.svg" aria-label="View the linearized network theory idea"><img src="sobolev-relu-idea.svg" alt="Fix the ReLU power ridge features and fit only their linear coefficients. Sobolev integral representations explain the approximation power of this linearized model." loading="lazy" width="480" height="280"></a>
                 <div class="highlight-card-body">
+                    <span class="highlight-label">Approximation theory</span>
                     <h3><a href="https://arxiv.org/abs/2505.00351">Sobolev spaces meet linearized ReLU networks</a></h3>
                     <p>An integral representation connects Sobolev regularity to ReLU<sup>k</sup> ridge functions. For sufficiently smooth targets and suitably distributed inner parameters, fitting only linear coefficients achieves optimal approximation rates up to logarithmic factors.</p>
                     <p class="highlight-venue">Mathematics of Computation · Accepted</p>
@@ -201,6 +211,18 @@
                 </div>
             </article>
         </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research" class="container">
+        <h2 class="section-title">Research Interests</h2>
+        <ul class="research-list">
+            <li class="list-item">Neural-network theory, kernels, and approximation</li>
+            <li class="list-item">Operator learning and AI for PDEs</li>
+            <li class="list-item">Multiscale, multigrid, and numerical homogenization methods</li>
+            <li class="list-item">Graph learning and scientific machine learning</li>
+        </ul>
+        <p>My work has appeared or been accepted in <i>Mathematics of Computation</i>, <i>Inverse Problems</i>, <i>Journal of Computational Physics</i>, <i>SIAM Multiscale Modeling &amp; Simulation</i>, <i>Applied and Computational Harmonic Analysis</i>, NeurIPS, ICLR, and LoG.</p>
     </section>
 
     <!-- Publications Section -->
