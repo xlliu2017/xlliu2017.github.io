@@ -32,7 +32,6 @@
 #opening .m-campus figcaption{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;font-size:16px;line-height:1.25;color:#50444b}
 #opening .m-campus a{font-size:14px;color:#675b62;text-decoration:none}
 #opening .m-campus a:hover{text-decoration:underline}
-#gb-merger-animation .film-window{aspect-ratio:5/2}
 #diff-ano-mechanism .cc-layout{display:grid;grid-template-columns:minmax(0,1.27fr) minmax(0,1fr);gap:28px;min-height:0}
 #diff-ano-mechanism .inverse-pair{grid-template:repeat(2,auto)/minmax(0,1fr);align-content:center;gap:14px}
 #diff-ano-mechanism .inverse-pair figure{display:block}

@@ -516,46 +516,6 @@ dialog h2 { font-size:28px; margin:0 0 20px; }
 .hano-evidence figure{height:100%;min-height:0;margin:0;display:grid;grid-template-rows:auto minmax(0,1fr);text-align:center}
 .hano-evidence figcaption{font-size:.66em;font-weight:650;color:#51222d;padding-bottom:.23em}
 .hano-evidence img{width:100%;height:100%;object-fit:contain;min-height:0}
-</style><style id="gb-v7-style">.gb-body{height:100%;display:flex;flex-direction:column;gap:16px;min-height:0}
-.gb-slide .slide-header h2{max-width:1120px}
-.gb-body p{margin:0}
-.gb-lead{font-size:22px;color:var(--ink);font-weight:550;line-height:1.26}
-.gb-layout{display:grid;grid-template-columns:1.06fr 1fr;gap:20px;align-items:stretch}
-.gb-method,.gb-outcomes{min-width:0;border:1px solid var(--rule);border-radius:9px;padding:17px 18px;background:#fff}
-.gb-body h3{margin:0 0 13px;color:var(--blue);font-size:24px}
-.gb-method-row{display:grid;grid-template-columns:100px auto;align-items:start;gap:8px;margin:0 0 11px;font-size:19px;line-height:1.24}
-.gb-method-row b{color:var(--blue)}
-.gb-common{border-top:1px solid var(--rule);padding-top:10px;display:grid;gap:4px;font-size:18px;line-height:1.28}
-.gb-common b{color:var(--blue)}
-.gb-result-row{display:grid;grid-template-columns:189px 1fr 76px;gap:10px;align-items:center;margin:0 0 13px;font-size:19px;line-height:1.2}
-.gb-result-row strong{text-align:right;color:var(--blue);font-size:24px}
-.gb-track{height:11px;border-radius:20px;background:#f5eaf0;overflow:hidden}
-.gb-track i{display:block;height:100%;background:#b790a2;border-radius:inherit}
-.gb-best .gb-track i{background:var(--blue)}
-.gb-small{color:var(--muted);font-size:17px;line-height:1.28}
-.gb-take{background:#faf0f4;border-left:4px solid var(--teal);padding:11px 13px;color:var(--blue);font-size:21px;line-height:1.28}
-.gb-demo{gap:10px}
-.gb-figure{margin:0;display:grid;gap:5px;align-items:center;min-height:0}
-.gb-player{place-self:center;width:100%;height:388px;display:flex;justify-content:center}
-.gb-player video,.gb-screen-poster{max-width:100%;height:100%;object-fit:contain;display:block}
-.gb-player{position:relative}
-.gb-screen-poster{position:absolute;inset:0;margin:auto;pointer-events:none}
-.gb-player.has-frame .gb-screen-poster{visibility:hidden}
-@media print{.gb-player.has-frame .gb-screen-poster{visibility:visible}}
-.gb-figure figcaption{font-size:18px;text-align:center;color:var(--ink);line-height:1.26}
-@media print{.gb-player video{display:none}.gb-player .gb-screen-poster{display:block}}
-.gb-mediabar{display:flex;align-items:center;gap:15px}
-.gb-mediabar figcaption{flex:1;text-align:left}
-.gb-controls{display:flex;gap:6px;white-space:nowrap;align-items:center}
-.gb-controls button,.gb-controls a{padding:5px 9px;border-radius:5px;border:1px solid var(--rule);font-family:inherit;font-size:16px;font-weight:600;line-height:1.15;color:var(--blue);background:#f9eef3;text-decoration:none;cursor:pointer}
-@media print{.gb-controls{display:none}}
-.gb-lane{display:grid;gap:8px;border-bottom:1px solid var(--rule);padding:0 0 9px;margin:0 0 9px;font-size:18px}
-.gb-lane b,.gb-note b{color:var(--blue)}
-.gb-flow{display:flex;gap:7px;align-items:center;justify-content:flex-start;font-size:16px;line-height:1.18}
-.gb-flow span{display:block;border:1px solid var(--rule);border-radius:6px;padding:6px 9px;background:#f9eef3}
-.gb-flow span:first-child{background:#fff}
-.gb-flow i{color:var(--blue);font-style:normal;flex:none}
-.gb-note{font-size:16px;color:var(--muted);line-height:1.24}
 </style><link rel="stylesheet" href="presenter-builds.css"><link rel="stylesheet" href="mechanics-story.css"><script src="presenter-builds.js"></script><link rel="stylesheet" href="collaboration-zh.css"></head><body><section class="slide-container institute-content mechanics mechanics-cover usct" data-index="1" aria-label="第 1 页" data-seconds="35" data-source-index="mechanics" id="opening">
 <header class="slide-header"><p class="section-label">第七届多尺度力学智能模拟与控制研讨会（ISCMM-2026） · 南宁</p><h1>计算力学中的多重网格：<br>场预测、方程求解与反演成像</h1></header>
 <main class="slide-body"><div class="m-cover-main">
@@ -922,18 +882,6 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
       progress.title=`第 ${beat+1} / ${groups.length+1} 步 · 方向键或空格前进`;
       Array.from(progress.children).forEach((c,i)=>c.classList.toggle('on',i<=beat));
     }
-    for(const v of document.querySelectorAll('video.gb-clip')){
-      const box=v.closest('.gb-player');
-      const stage=!slides[index].contains(v)||beat===0?'setup':beat===1?'motion':'result';
-      const old=box.dataset.demoStage;
-      box.dataset.demoStage=stage;
-      if(old===stage&&!reset)continue;
-      box.classList.remove('has-frame');
-      if(stage==='motion'){
-        if(v.readyState>0)v.currentTime=0;
-        if(!reduceMotion.matches)v.play().catch(()=>{});
-      }else v.pause();
-    }
   }
   function move(dir,skip=false){
     const total=builds[index].groups.length;
@@ -981,7 +929,7 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
   document.querySelectorAll('[data-action]').forEach(b=>b.addEventListener('click',()=>action(b.dataset.action)));
   document.querySelectorAll('.close-dialog').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
   addEventListener('keydown',e=>{
-    if(overview.open||notes.open||e.target.closest?.('video,.gb-controls'))return;
+    if(overview.open||notes.open||e.target.closest?.('video'))return;
     if(['ArrowRight','ArrowDown','PageDown',' '].includes(e.key)){if(e.key===' '&&e.target.closest?.('button,a'))return;e.preventDefault();move(1,e.shiftKey);}
     if(['ArrowLeft','ArrowUp','PageUp'].includes(e.key)){e.preventDefault();move(-1,e.shiftKey);}
     if(e.key==='Home'){e.preventDefault();show(0);}
@@ -993,25 +941,9 @@ c100.7 8.3 195.3 44 280 108 55.3 42 101.7 93 139 153l9 14c2.7-4 5.7-8.7 9-14
   addEventListener('hashchange',fromHash);
   addEventListener('resize',resize);
   let startX;
-  addEventListener('touchstart',e=>{if(e.touches.length===1&&!e.target.closest?.('video,.gb-controls'))startX=e.touches[0].clientX;},{passive:true});
+  addEventListener('touchstart',e=>{if(e.touches.length===1&&!e.target.closest?.('video'))startX=e.touches[0].clientX;},{passive:true});
   addEventListener('touchend',e=>{if(startX==null||overview.open||notes.open)return;const dx=e.changedTouches[0].clientX-startX;if(Math.abs(dx)>65)move(dx<0?1:-1);startX=undefined;},{passive:true});
   resize();fromHash();
 })();
 </script>
-<script>(() => {
-  for (const v of document.querySelectorAll('video.gb-clip')){
-  const slide=v.closest('section');
-  const toggle=slide.querySelector('[data-gb-media="toggle"]');
-  const restart=slide.querySelector('[data-gb-media="restart"]');
-  const status=()=>{toggle.textContent=v.paused?'播放':'暂停';};
-  const revealFrame=()=>{if(slide.classList.contains('active')&&!v.paused&&!v.closest('.is-future'))v.closest('.gb-player').classList.add('has-frame');};
-  v.addEventListener('play',()=>{
-    if(typeof v.requestVideoFrameCallback==='function')v.requestVideoFrameCallback(revealFrame);
-    else v.addEventListener('timeupdate',revealFrame,{once:true});
-  });
-  v.addEventListener('play',status);v.addEventListener('pause',status);
-  toggle.addEventListener('click',()=>{if(v.paused)v.play().catch(()=>{});else v.pause();});
-  restart.addEventListener('click',()=>{v.currentTime=0;v.play().catch(()=>{});});
-  status();
-  }
-})();</script></body></html>
+</body></html>

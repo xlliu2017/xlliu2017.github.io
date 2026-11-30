@@ -7,8 +7,6 @@ window.presenterBuilds = {
   'mgno-layer': [['.mg-up span']],
   'self-composition': [['.loop-pass-1'], ['.loop-pass-2'], ['.loop-pass-3']],
   'train-and-unroll': [['.tu-plan td:nth-child(3) .tu-chain'], ['.tu-plan td:nth-child(4) .tu-chain']],
-  'gb-merger-animation': [['.gb-controls'], ['figcaption', '.gb-small']],
-  'gb-breakup-animation': [['.gb-controls'], ['figcaption', '.gb-small']],
   'solver-check': [['.m-loopback', '.m-cols .equation']],
   'adaptive-coarse-space': [['.mc17-coarser'], ['.mc17-reads'], ['.mc17-return-tag'], ['.mc17-next-run']],
   'ultrasound-solve': [['.u-bars > :last-child', '.m-take']],
