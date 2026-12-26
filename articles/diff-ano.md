@@ -1,5 +1,7 @@
 # 从声波测量到声速图：生成模型与物理约束下的超声断层成像
 
+> **版本说明**：Diff-ANO 已被 *Inverse Problems* 接收（[期刊 DOI](https://doi.org/10.1088/1361-6420/aec045)）。本文图号、表号及实验数据沿用 [arXiv v2](https://arxiv.org/html/2507.16344v2)，未与期刊接收稿逐项核对。
+
 > **导读**：生成模型能画出很逼真的图像，但科学成像的问题是：这幅图能不能解释仪器实际测到的信号？在超声断层成像中，测量不完整时，数据往往不足以确定所有细节；反复计算波场又会拖慢重建。Diff-ANO［1］用生成先验提出候选声速图，再用波动方程检查并修正它。
 
 ## 探头记录的是波，而不是声速
@@ -77,7 +79,7 @@ Diff-ANO 首先用直接反演网络从读数估计一幅初步声速图。它�
 
 ## 参考文献
 
-1. Cao X, Ding Q, Liu X, et al. [Diff-ANO: Towards Fast High-Resolution Ultrasound Computed Tomography via Conditional Consistency Models and Adjoint Neural Operators](https://arxiv.org/html/2507.16344v2). *arXiv*, 2026: 2507.16344v2.
+1. Cao X, Ding Q, Liu X, et al. [Diff-ANO: Towards Fast High-Resolution Ultrasound Computed Tomography via Conditional Consistency Models and Adjoint Neural Operators](https://doi.org/10.1088/1361-6420/aec045). *Inverse Problems*（接收稿）；[arXiv:2507.16344v2](https://arxiv.org/html/2507.16344v2)。
 2. Sandhu GY, Li C, Roy O, et al. [Frequency domain ultrasound waveform tomography: breast imaging using a ring transducer](https://doi.org/10.1088/0031-9155/60/14/5381). *Physics in Medicine & Biology*, 2015, 60(14): 5381–5398.
 3. Zhang N, Zhao Y, Yuan Y, et al. [Cross-correlation adjustment full-waveform inversion with source encoding in ultrasound computed tomography](https://doi.org/10.1016/j.ultras.2024.107392). *Ultrasonics*, 2024, 142: 107392.
 4. Zeng Z, Zheng Y, Hu H, et al. [OpenBreastUS: Benchmarking Neural Operators for Wave Imaging Using Breast Ultrasound Computed Tomography](https://arxiv.org/abs/2507.15035). *arXiv*, 2025: 2507.15035.
